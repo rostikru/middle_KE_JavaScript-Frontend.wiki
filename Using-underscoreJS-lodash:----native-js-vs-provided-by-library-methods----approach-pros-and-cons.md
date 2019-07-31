@@ -31,3 +31,18 @@ var sum = _.reduce([1, 2, 3], function(memo, num){ return memo + num; }, 0);
 
 
 https://underscorejs.org/
+
+***
+
+# **Lodash**
+
+https://lodash.com/docs/4.17.15
+Lodash-functions-everyone-should-know:
+https://medium.com/voobans-tech-stories/10-lodash-functions-everyone-should-know-334b372aec5d
+
+https://joefleming.net/posts/use-lodash-instead-of-underscore/
+
+Я создал Lo-Dash, чтобы обеспечить более согласованную поддержку итераций между средами для массивов, строк, объектов и объектов arguments
+Underscore имеет противоречивую поддержку массивов, строк, объектов и arguments объектов. В более новых браузерах методы Underscore игнорируют дыры в массивах, методы "Objects" перебирают объекты arguments, строки обрабатываются как массивы, а методы корректно перебирают функции (игнорируя их свойство "prototype") и объекты (итерируя теневые свойства, такие как "toString") и "valueOf"), тогда как в старых браузерах их не будет. Кроме того, методы Underscore, такие как _.clone сохраняют дыры в массивах, в то время как другие, такие как _.flatten этого не делают.
+
+http://qaru.site/questions/1014/differences-between-lodash-and-underscore
